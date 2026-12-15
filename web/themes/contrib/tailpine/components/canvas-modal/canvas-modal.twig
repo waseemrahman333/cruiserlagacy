@@ -4,7 +4,7 @@
   "Center" : 'justify-center',
   "End" : 'justify-end',
  } %}
-{% set variants = setVariant[variant] ?? 'justify-center' %}
+{% set variants = setVariant[alignment] ?? 'justify-center' %}
 <div x-data="{ modalIsOpen: false }">
   <button
     x-on:click="modalIsOpen = true"
@@ -41,12 +41,13 @@
       <div class="p-6">{{ content }}</div>
 
         <div class="flex justify-end gap-2 border-t border-body p-4">
-          {% include 'tailpine:canvas-cta' with {
-            title: 'Close The Modal',
-            link: '#',
-            size: 'rounded-sm',
-            color_schema: 'secondary'
-          } %}
+          <button
+            type="button"
+            x-on:click="modalIsOpen = false"
+            class="inline-flex w-fit items-center justify-center gap-4 rounded-sm bg-secondary px-8 py-3 text-base font-semibold text-secondary-content transition-all duration-300 hover:bg-secondary/80 focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-offset-2"
+          >
+            Close The Modal
+          </button>
         </div>
 
   </div>

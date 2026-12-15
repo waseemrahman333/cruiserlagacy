@@ -48,6 +48,17 @@
   font-display: swap;
 }
 
+body.user-is-admin .region-header:has(header.fix),
+body.user-is-admin .region-header:has(header.sticky) {
+  position: static !important;
+  inset: auto !important;
+}
+
+body.user-is-admin .region-header header.sticky {
+  position: static !important;
+  top: auto !important;
+}
+
 
 /*
  * Custom Theme Fonts

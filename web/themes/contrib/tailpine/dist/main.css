@@ -2264,9 +2264,6 @@
   .gap-\[clamp\(16px\,2vw\,24px\)\] {
     gap: clamp(16px, 2vw, 24px);
   }
-  .gap-\[clamp\(18px\,2vw\,24px\)\] {
-    gap: clamp(18px, 2vw, 24px);
-  }
   .gap-\[clamp\(20px\,20px\,30px\)\] {
     gap: clamp(20px, 20px, 30px);
   }
@@ -3156,9 +3153,6 @@
   .p-8 {
     padding: calc(var(--spacing) * 8);
   }
-  .p-\[clamp\(20px\,5vw\,100px\)\] {
-    padding: clamp(20px, 5vw, 100px);
-  }
   .\!px-0 {
     padding-inline: calc(var(--spacing) * 0) !important;
   }
@@ -3764,9 +3758,6 @@
   }
   .text-\[clamp\(30px\,1\.666vw\+24\.67px\,46px\)\] {
     font-size: clamp(30px, 1.666vw + 24.67px, 46px);
-  }
-  .text-\[clamp\(30px\,2vw\+1rem\,46px\)\] {
-    font-size: clamp(30px, 2vw + 1rem, 46px);
   }
   .text-\[clamp\(34px\,5vw\,50px\)\] {
     font-size: clamp(34px, 5vw, 50px);
@@ -6101,11 +6092,6 @@
       padding-block: calc(var(--spacing) * 12);
     }
   }
-  .sm\:py-12\.5 {
-    @media (width >= 40rem) {
-      padding-block: calc(var(--spacing) * 12.5);
-    }
-  }
   .sm\:py-16 {
     @media (width >= 40rem) {
       padding-block: calc(var(--spacing) * 16);
@@ -8171,16 +8157,6 @@
       grid-template-columns: repeat(12, minmax(0, 1fr));
     }
   }
-  .lg\:flex-col {
-    @media (width >= 64rem) {
-      flex-direction: column;
-    }
-  }
-  .lg\:flex-col-reverse {
-    @media (width >= 64rem) {
-      flex-direction: column-reverse;
-    }
-  }
   .lg\:flex-row {
     @media (width >= 64rem) {
       flex-direction: row;
@@ -8423,11 +8399,6 @@
   .lg\:py-\[104px\] {
     @media (width >= 64rem) {
       padding-block: 104px;
-    }
-  }
-  .lg\:pr-8 {
-    @media (width >= 64rem) {
-      padding-right: calc(var(--spacing) * 8);
     }
   }
   .lg\:pr-18 {

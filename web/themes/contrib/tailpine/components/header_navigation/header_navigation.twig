@@ -40,11 +40,12 @@
 {% set gap_class = gap_map[column_gap ?? 'md']   ?? 'gap-6' %}
 {% set shadow_on  = header_shadow ?? false %}
 {% set border_on = show_border ?? false %}
+{% set effective_header_behavior = is_admin ? 'static' : header_behavior %}
 
 
 
 {% set is_sticky_transparent =
-  header_behavior == 'sticky' and background_color == 'transparent'
+  effective_header_behavior == 'sticky' and background_color == 'transparent'
 %}
 
 
@@ -52,7 +53,7 @@
       'sticky': 'sticky',
       'fixed': 'fix',
       'static': 'relative'
-    }[header_behavior] }} z-100">
+    }[effective_header_behavior] }} z-100">
 {# menuOpen: set by the main menu burger (mobile-menu event). While the
    mobile menu is open the header gets the light page background and dark
    text, so the burger and links always contrast. #}

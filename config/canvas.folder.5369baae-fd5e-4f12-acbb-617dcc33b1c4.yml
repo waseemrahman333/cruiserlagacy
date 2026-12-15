@@ -9,8 +9,6 @@ dependencies:
     - canvas.component.sdc.tailpine.canvas-dynamic-grids
     - canvas.component.sdc.tailpine.canvas-faq-block
     - canvas.component.sdc.tailpine.canvas-faq-blockitem
-    - canvas.component.sdc.tailpine.canvas-feature-grid
-    - canvas.component.sdc.tailpine.canvas-feature-griditem
     - canvas.component.sdc.tailpine.canvas-hover-reveal
     - canvas.component.sdc.tailpine.canvas-image-mosaic
     - canvas.component.sdc.tailpine.canvas-image-mosaicitem
@@ -29,8 +27,6 @@ dependencies:
     - canvas.component.sdc.tailpine.canvas-timeline
     - canvas.component.sdc.tailpine.canvas-timelineitem
     - canvas.component.sdc.tailpine.canvas-video-spotlight
-    - canvas.component.sdc.tailpine.tailpine-flexible-grid
-    - canvas.component.sdc.tailpine.tailpine-flexible-grid-item
 name: Tailpine
 configEntityTypeId: component
 weight: 0
@@ -41,8 +37,6 @@ items:
   - sdc.tailpine.canvas-dynamic-grids
   - sdc.tailpine.canvas-faq-block
   - sdc.tailpine.canvas-faq-blockitem
-  - sdc.tailpine.canvas-feature-grid
-  - sdc.tailpine.canvas-feature-griditem
   - sdc.tailpine.canvas-hover-reveal
   - sdc.tailpine.canvas-image-mosaic
   - sdc.tailpine.canvas-image-mosaicitem
@@ -61,5 +55,3 @@ items:
   - sdc.tailpine.canvas-timeline
   - sdc.tailpine.canvas-timelineitem
   - sdc.tailpine.canvas-video-spotlight
-  - sdc.tailpine.tailpine-flexible-grid
-  - sdc.tailpine.tailpine-flexible-grid-item

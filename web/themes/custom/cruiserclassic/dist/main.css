@@ -2421,9 +2421,6 @@
   .gap-\[clamp\(16px\,2vw\,26px\)\] {
     gap: clamp(16px, 2vw, 26px);
   }
-  .gap-\[clamp\(18px\,2vw\,24px\)\] {
-    gap: clamp(18px, 2vw, 24px);
-  }
   .gap-\[clamp\(20px\,20px\,30px\)\] {
     gap: clamp(20px, 20px, 30px);
   }
@@ -3451,9 +3448,6 @@
   .p-\[clamp\(20px\,2\.4vw\,40px\)\] {
     padding: clamp(20px, 2.4vw, 40px);
   }
-  .p-\[clamp\(20px\,5vw\,100px\)\] {
-    padding: clamp(20px, 5vw, 100px);
-  }
   .\!px-0 {
     padding-inline: calc(var(--spacing) * 0) !important;
   }
@@ -4194,9 +4188,6 @@
   }
   .text-\[clamp\(30px\,1\.666vw\+24\.67px\,46px\)\] {
     font-size: clamp(30px, 1.666vw + 24.67px, 46px);
-  }
-  .text-\[clamp\(30px\,2vw\+1rem\,46px\)\] {
-    font-size: clamp(30px, 2vw + 1rem, 46px);
   }
   .text-\[clamp\(34px\,5vw\,50px\)\] {
     font-size: clamp(34px, 5vw, 50px);
@@ -6900,11 +6891,6 @@
       padding-block: calc(var(--spacing) * 12);
     }
   }
-  .sm\:py-12\.5 {
-    @media (width >= 40rem) {
-      padding-block: calc(var(--spacing) * 12.5);
-    }
-  }
   .sm\:py-16 {
     @media (width >= 40rem) {
       padding-block: calc(var(--spacing) * 16);
@@ -9319,16 +9305,6 @@
       grid-template-columns: repeat(12, minmax(0, 1fr));
     }
   }
-  .lg\:flex-col {
-    @media (width >= 64rem) {
-      flex-direction: column;
-    }
-  }
-  .lg\:flex-col-reverse {
-    @media (width >= 64rem) {
-      flex-direction: column-reverse;
-    }
-  }
   .lg\:flex-row {
     @media (width >= 64rem) {
       flex-direction: row;
@@ -9571,11 +9547,6 @@
   .lg\:py-\[104px\] {
     @media (width >= 64rem) {
       padding-block: 104px;
-    }
-  }
-  .lg\:pr-8 {
-    @media (width >= 64rem) {
-      padding-right: calc(var(--spacing) * 8);
     }
   }
   .lg\:pr-18 {
@@ -13334,6 +13305,15 @@ h6 {
   font-weight: 400;
   font-style: normal;
   font-display: swap;
+}
+body.user-is-admin .region-header:has(header.fix),
+body.user-is-admin .region-header:has(header.sticky) {
+  position: static !important;
+  inset: auto !important;
+}
+body.user-is-admin .region-header header.sticky {
+  position: static !important;
+  top: auto !important;
 }
 header .search-icon form {
   display: flex;
