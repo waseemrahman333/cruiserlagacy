@@ -9,7 +9,6 @@ dependencies:
     - canvas.component.sdc.cruiserclassic.who-we-are
     - canvas.component.sdc.olivero.teaser
     - canvas.component.sdc.tailpine.audio
-    - canvas.component.sdc.tailpine.base-media-text
     - canvas.component.sdc.tailpine.canvas-accordionheader
     - canvas.component.sdc.tailpine.canvas-accordionstyleone
     - canvas.component.sdc.tailpine.canvas-accordionstyletwo
@@ -19,7 +18,6 @@ dependencies:
     - canvas.component.sdc.tailpine.canvas-error404
     - canvas.component.sdc.tailpine.canvas-file-upload-help
     - canvas.component.sdc.tailpine.canvas-mark
-    - canvas.component.sdc.tailpine.canvas-mediaandtext
     - canvas.component.sdc.tailpine.canvas-modal
     - canvas.component.sdc.tailpine.canvas-openclose
     - canvas.component.sdc.tailpine.canvas-poststyleoneheader
@@ -47,7 +45,6 @@ items:
   - sdc.cruiserclassic.who-we-are
   - sdc.olivero.teaser
   - sdc.tailpine.audio
-  - sdc.tailpine.base-media-text
   - sdc.tailpine.canvas-accordionheader
   - sdc.tailpine.canvas-accordionstyleone
   - sdc.tailpine.canvas-accordionstyletwo
@@ -57,7 +54,6 @@ items:
   - sdc.tailpine.canvas-error404
   - sdc.tailpine.canvas-file-upload-help
   - sdc.tailpine.canvas-mark
-  - sdc.tailpine.canvas-mediaandtext
   - sdc.tailpine.canvas-modal
   - sdc.tailpine.canvas-openclose
   - sdc.tailpine.canvas-poststyleoneheader

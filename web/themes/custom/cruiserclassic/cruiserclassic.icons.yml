@@ -21,3 +21,23 @@ tailpine_icons:
          aria-hidden="true">
       {{ content }}
     </svg>
+
+# tailpine_icons:
+#   label: "Tailpine Icons"
+#   extractor: svg
+#   config:
+#     sources:
+#       - images/icons/*.svg
+#       - images/icons/*/*.svg
+#   template: >-
+#     <svg xmlns="http://www.w3.org/2000/svg"
+#           class="icon text-icon-{{ icon_id|clean_class }} {{ attributes.class }}"
+#          viewBox="0 0 24 24"
+#          width="100%"
+#          height="100%"
+#          fill="currentColor"
+#          stroke = "none"
+#          stroke-width= "2"
+#          style="display:block"
+#          aria-hidden="true"
+#          focusable="false">{{ content }}</svg>

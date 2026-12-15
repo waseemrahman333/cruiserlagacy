@@ -7,7 +7,6 @@ dependencies:
     - canvas.component.sdc.cruiserclassic.flexbox
     - canvas.component.sdc.cruiserclassic.section
     - canvas.component.sdc.cruiserclassic.tile-grid
-    - canvas.component.sdc.tailpine.canvas-section
     - canvas.component.sdc.tailpine.canvas-sidebar
     - canvas.component.sdc.tailpine.flex-item
     - canvas.component.sdc.tailpine.flexbox
@@ -22,7 +21,6 @@ items:
   - sdc.cruiserclassic.flexbox
   - sdc.cruiserclassic.section
   - sdc.cruiserclassic.tile-grid
-  - sdc.tailpine.canvas-section
   - sdc.tailpine.canvas-sidebar
   - sdc.tailpine.flex-item
   - sdc.tailpine.flexbox
