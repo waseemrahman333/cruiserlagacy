@@ -1,0 +1,27 @@
+uuid: 01591898-e7a9-426a-818d-944984d35714
+langcode: en
+status: true
+dependencies:
+  config:
+    - system.menu.quick-links
+  module:
+    - system
+active_version: 631125561071f763
+versioned_properties:
+  active:
+    settings:
+      default_settings:
+        id: 'system_menu_block:quick-links'
+        label: 'Quick Links'
+        label_display: '0'
+        provider: system
+        level: 1
+        depth: null
+        expand_all_items: false
+    fallback_metadata:
+      slot_definitions: null
+label: 'Quick Links'
+id: block.system_menu_block.quick-links
+provider: system
+source: block
+source_local_id: 'system_menu_block:quick-links'

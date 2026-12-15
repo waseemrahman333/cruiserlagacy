@@ -1,0 +1,21 @@
+uuid: 9b2d630c-66af-47c2-87a3-9e5e843ddbf7
+langcode: en
+status: true
+dependencies:
+  theme:
+    - tailpine
+active_version: d54b181baa9953d9
+versioned_properties:
+  active:
+    settings:
+      prop_field_definitions: {  }
+    fallback_metadata:
+      slot_definitions:
+        content:
+          title: Content
+          description: 'The renderable content arrays for the user profile.'
+label: 'User Profile (Canvas)'
+id: sdc.tailpine.canvas-user
+provider: tailpine
+source: sdc
+source_local_id: 'tailpine:canvas-user'

@@ -1,0 +1,10 @@
+uuid: 78bec284-2eae-46f2-a29d-5a1d8cbdefb8
+langcode: en
+status: true
+dependencies:
+  theme:
+    - cruiserclassic
+id: cruiserclassic.sidebar_left
+region: sidebar_left
+theme: cruiserclassic
+component_tree: {  }

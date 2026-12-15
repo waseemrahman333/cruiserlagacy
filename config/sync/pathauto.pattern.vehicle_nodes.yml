@@ -1,0 +1,23 @@
+uuid: e850c3e9-4215-4790-bb4c-bd794e15b24b
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.vehicle
+  module:
+    - node
+id: vehicle_nodes
+label: 'Vehicle nodes'
+type: 'canonical_entities:node'
+pattern: '/vehicles/[node:title]'
+selection_criteria:
+  ba76ea54-8f45-45a6-97fd-4a5f8990faff:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      vehicle: vehicle
+selection_logic: and
+weight: -5
+relationships: {  }

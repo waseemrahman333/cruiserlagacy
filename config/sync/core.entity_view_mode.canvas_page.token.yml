@@ -1,0 +1,11 @@
+uuid: 38be3b19-fdf1-401d-ac25-dd44a332dcbf
+langcode: en
+status: true
+dependencies:
+  module:
+    - canvas
+id: canvas_page.token
+label: Token
+description: null
+targetEntityType: canvas_page
+cache: true

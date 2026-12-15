@@ -1,0 +1,22 @@
+uuid: 75e38146-386b-42e1-9068-c34024b0c29e
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - cruiserclassic
+_core:
+  default_config_hash: p80el4qHK3PJIPoUwdbvotsSadwHo-0Ob7lAwl_SbDg
+id: cruiserclassic_help
+theme: cruiserclassic
+region: help
+weight: 0
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }

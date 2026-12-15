@@ -1,0 +1,19 @@
+uuid: f99c658a-c18b-48f7-a006-d3e43c88075b
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.block.system_breadcrumb_block
+  theme:
+    - cruiserclassic
+id: cruiserclassic.breadcrumb
+region: breadcrumb
+theme: cruiserclassic
+component_tree:
+  '0:6d3cd8a1-37df-4d24-9c8f-dcdd3d2410db':
+    uuid: 6d3cd8a1-37df-4d24-9c8f-dcdd3d2410db
+    component_id: block.system_breadcrumb_block
+    component_version: 0d7e961dd03aa710
+    inputs:
+      label: Breadcrumbs
+      label_display: '0'

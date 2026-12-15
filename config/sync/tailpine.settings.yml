@@ -1,0 +1,44 @@
+_core:
+  default_config_hash: Rp8q2lbD2HuLBNdJt-iA6AS_Lq7T9L4BHvqQsS1YlOs
+logo:
+  use_default: true
+color_theme: coffee
+tailpine_enable_color: true
+tailpine_color_primary: '#033017'
+tailpine_color_on_primary: '#FFFFFF'
+tailpine_color_secondary: '#C9A76A'
+tailpine_color_on_secondary: '#FFFFFF'
+tailpine_color_tertiary: '#FFF7DF'
+tailpine_color_on_tertiary: '#555555'
+tailpine_color_body: '#555555'
+tailpine_color_heading: '#292A2C'
+tailpine_color_body_bg: '#f4efe6'
+tailpine_color_surface_100: '#FFFFFF'
+tailpine_color_surface_200: '#FAFAFA'
+tailpine_color_surface_300: '#ECECEC'
+tailpine_color_border: '#C8C1B2'
+tailpine_color_dark: '#292A2C'
+tailpine_color_focus_ring: '#eeaab0'
+tailpine_color_shadow: 'rgba(0, 0, 0, 0.1)'
+tailpine_color_success: '#166534'
+tailpine_color_on_success: '#FFFFFF'
+tailpine_color_warning: '#D97706'
+tailpine_color_on_warning: '#FFFFFF'
+tailpine_color_error: '#991B1B'
+tailpine_color_on_error: '#FFFFFF'
+tailpine_color_info: '#075985'
+tailpine_color_on_info: '#FFFFFF'
+header_class: style4
+footer_class: style2
+header_fixed: '0'
+container_style: fluid
+show_color_switcher: false
+color_switcher_region: secondary_menu
+container_padding_mobile: 20
+container_padding_tablet: 60
+container_padding_desktop: 96
+container_padding_wide: 120
+body_font_size: '16'
+body_font_family: inter
+heading_font_family: Montserrat
+tailpine_colors_reset_done: true

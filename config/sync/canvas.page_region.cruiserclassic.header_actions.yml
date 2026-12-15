@@ -1,0 +1,22 @@
+uuid: 7cb34a6c-30a8-4d90-987e-e920ac60e93a
+langcode: en
+status: true
+dependencies:
+  config:
+    - canvas.component.block.system_menu_block.account
+  theme:
+    - cruiserclassic
+id: cruiserclassic.header_actions
+region: header_actions
+theme: cruiserclassic
+component_tree:
+  '0:1f290904-4679-41c4-8651-12836c6a7ed5':
+    uuid: 1f290904-4679-41c4-8651-12836c6a7ed5
+    component_id: block.system_menu_block.account
+    component_version: bc0ea0dab4832c55
+    inputs:
+      label: 'User account menu'
+      label_display: '0'
+      level: 1
+      depth: 2
+      expand_all_items: false

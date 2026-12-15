@@ -1,0 +1,23 @@
+uuid: dcb95afe-b39f-4894-9544-b207769b8806
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.gallery
+  module:
+    - node
+id: gallery_url
+label: 'Gallery Url'
+type: 'canonical_entities:node'
+pattern: '/gallery/[node:title]'
+selection_criteria:
+  d07528dc-f43d-4d84-a6d8-8d975a9df727:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      gallery: gallery
+selection_logic: and
+weight: -5
+relationships: {  }
